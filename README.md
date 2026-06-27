@@ -81,12 +81,3 @@ lib/
 
 ---
 
-## Pengembang
-
-**Agnesha Riby**
-
----
-
-## Lisensi
-
-Project ini dikembangkan untuk keperluan pembelajaran dan portfolio.
